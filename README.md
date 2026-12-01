@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/amanversee/leetCodeSQL/tree/master/0149-max-points-on-a-line) |
 | [0172-factorial-trailing-zeroes](https://github.com/amanversee/leetCodeSQL/tree/master/0172-factorial-trailing-zeroes) |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanversee/leetCodeSQL/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3360-stone-removal-game](https://github.com/amanversee/leetCodeSQL/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/amanversee/leetCodeSQL/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/amanversee/leetCodeSQL/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/amanversee/leetCodeSQL/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0300-longest-increasing-subsequence](https://github.com/amanversee/leetCodeSQL/tree/master/0300-longest-increasing-subsequence) |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/amanversee/leetCodeSQL/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -380,10 +382,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/amanversee/leetCodeSQL/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/amanversee/leetCodeSQL/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 ## Enumeration
 |  |
 | ------- |
@@ -391,5 +395,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/amanversee/leetCodeSQL/tree/master/3411-maximum-subarray-with-equal-products) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/amanversee/leetCodeSQL/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
